@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Medidagtor Pedia</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://unpkg.com/lucide-static/font/lucide.css" rel="stylesheet">
+</head>
+<body class="bg-gradient-to-br from-gray-900 via-indigo-950 to-black text-white min-h-screen flex">
+
+  <!-- Sidebar -->
+  <aside id="sidebar" class="fixed top-0 left-0 h-full w-64 bg-black/80 backdrop-blur-lg shadow-lg border-r border-indigo-500 transform -translate-x-64 md:translate-x-0 transition-transform">
+    <div class="p-4 flex items-center justify-between border-b border-indigo-500">
+      <h1 class="text-xl font-bold text-indigo-400">Medidagtor Pedia</h1>
+      <button id="closeBtn" class="md:hidden text-gray-300 hover:text-white">✕</button>
+    </div>
+    <nav class="p-4 space-y-2 text-gray-300">
+      <a href="dunia.html" class="flex items-center gap-3 p-2 rounded-lg hover:bg-indigo-700/50 transition"><i class="lucide lucide-globe"></i> Dunia & Alam Semesta</a>
+      <a href="ras.html" class="flex items-center gap-3 p-2 rounded-lg hover:bg-indigo-700/50 transition"><i class="lucide lucide-users"></i> Ras & Makhluk</a>
+      <a href="portal.html" class="flex items-center gap-3 p-2 rounded-lg hover:bg-indigo-700/50 transition"><i class="lucide lucide-book"></i> Batu Portal</a>
+      <a href="kerajaan.html" class="flex items-center gap-3 p-2 rounded-lg hover:bg-indigo-700/50 transition"><i class="lucide lucide-shield"></i> Kerajaan & Politik</a>
+      <a href="karakter.html" class="flex items-center gap-3 p-2 rounded-lg hover:bg-indigo-700/50 transition"><i class="lucide lucide-swords"></i> Karakter</a>
+      <a href="monster.html" class="flex items-center gap-3 p-2 rounded-lg hover:bg-indigo-700/50 transition"><i class="lucide lucide-skull"></i> Monster Gabungan</a>
+      <a href="timeline.html" class="flex items-center gap-3 p-2 rounded-lg hover:bg-indigo-700/50 transition"><i class="lucide lucide-timer"></i> Timeline & Sejarah</a>
+      <a href="kekuatan.html" class="flex items-center gap-3 p-2 rounded-lg hover:bg-indigo-700/50 transition"><i class="lucide lucide-zap"></i> Kekuatan & Teknik</a>
+      <a href="lokasi.html" class="flex items-center gap-3 p-2 rounded-lg hover:bg-indigo-700/50 transition"><i class="lucide lucide-map"></i> Lokasi & Geografi</a>
+      <a href="arsip.html" class="flex items-center gap-3 p-2 rounded-lg hover:bg-indigo-700/50 transition"><i class="lucide lucide-archive"></i> Arsip Khusus</a>
+      <a href="media.html" class="flex items-center gap-3 p-2 rounded-lg hover:bg-indigo-700/50 transition"><i class="lucide lucide-image"></i> Media & Ekstra</a>
+      <a href="behind.html" class="flex items-center gap-3 p-2 rounded-lg hover:bg-indigo-700/50 transition"><i class="lucide lucide-book-open"></i> Behind the Lore</a>
+      <a href="index.html" class="flex items-center gap-3 p-2 rounded-lg hover:bg-indigo-700/50 transition"><i class="lucide lucide-list"></i> Index</a>
+    </nav>
+  </aside>
+
+  <!-- Main Content -->
+  <main class="flex-1 ml-0 md:ml-64 p-6">
+    <button id="menuBtn" class="md:hidden mb-4 bg-indigo-600 px-4 py-2 rounded-lg">☰ Menu</button>
+    <div class="max-w-4xl mx-auto">
+      <h2 class="text-4xl font-extrabold text-indigo-300 mb-4">Selamat Datang di Medidagtor Pedia</h2>
+      <p class="text-lg text-gray-300 leading-relaxed">
+        Klik menu di sebelah kiri untuk menjelajahi dunia <span class="text-indigo-400 font-semibold">Medidagtor</span>.
+      </p>
+    </div>
+  </main>
+
+  <!-- Script -->
+  <script>
+    const sidebar = document.getElementById("sidebar");
+    const menuBtn = document.getElementById("menuBtn");
+    const closeBtn = document.getElementById("closeBtn");
+
+    menuBtn.addEventListener("click", () => {
+      sidebar.classList.remove("-translate-x-64");
+    });
+
+    closeBtn.addEventListener("click", () => {
+      sidebar.classList.add("-translate-x-64");
+    });
+  </script>
+</body>
+</html>
